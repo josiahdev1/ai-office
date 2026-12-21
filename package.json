@@ -15,7 +15,7 @@
     "fleet:learn": "NODE_OPTIONS=\"--experimental-websocket\" npx tsx --env-file=.env.local -e \"require('./src/app/api/office/cron/learn/route.ts').handleAutonomousCycle().then(r => console.log('Learned:', r.knowledge?.title))\""
   },
   "dependencies": {
-    "@base-ui/react": "^1.9.0",
+    "@base-ui/react": "^1.10.0",
     "@huggingface/transformers": "^4.3.2",
     "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "^9.8.2",
