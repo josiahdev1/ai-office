@@ -39,7 +39,7 @@
     "recharts": "^3.11.3",
     "shadcn": "^4.24.1",
     "shiki": "^4.6.1",
-    "three": "^0.187.0",
+    "three": "^0.188.0",
     "tw-animate-css": "^1.5.0",
     "zod": "^4.6.7"
   },
@@ -48,7 +48,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.5.3",
